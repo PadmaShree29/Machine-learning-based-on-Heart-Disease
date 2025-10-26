@@ -1,0 +1,10 @@
+ pandas
+
+numpy 
+ scikit-learn==0.23.1
+
+ flask
+ matplotlib
+
+
+#python 3.8
